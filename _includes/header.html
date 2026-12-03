@@ -11,6 +11,10 @@
         <span>Blogs</span>
       </a>
       {% endunless %}
+      <a href="https://ai-skills.theintelliwise.com/">
+        {% include nav-icon.html name="skills" %}
+        <span>AI Skills</span>
+      </a>
       <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>
         {% include nav-icon.html name="about" %}
         <span>About</span>
