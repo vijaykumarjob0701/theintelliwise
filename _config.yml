@@ -5,16 +5,10 @@ title: The Intelliwise
 tagline: Applied engineering notes
 description: >-
   Practical, engineer-to-engineer notes on databases, Postgres, systems,
-  and applied ML/AI — by Vijay Kumar in Dublin.
+  and applied ML/AI.
 author:
   name: Vijay Kumar
-  location: Dublin, Ireland
-  role: Full-stack developer · Dublin
-  url: https://github.com/vijayliebe
-  github: https://github.com/vijayliebe
-  linkedin: https://www.linkedin.com/in/vijay-kumar-59b28b4a/
-  kaggle: https://www.kaggle.com/vijaykr0701
-buymeacoffee_url: https://www.buymeacoffee.com/vijay07
+buymeacoffee_url: ""
 # Official BMC button PNG (v2). Yellow stays readable on light and dark backgrounds.
 buymeacoffee_button: https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png
 url: "https://blogs.theintelliwise.com"
@@ -36,11 +30,7 @@ twitter:
   card: summary_large_image
 
 social:
-  name: Vijay Kumar
-  links:
-    - https://www.linkedin.com/in/vijay-kumar-59b28b4a/
-    - https://github.com/vijayliebe
-    - https://www.kaggle.com/vijaykr0701
+  name: The Intelliwise
 
 markdown: kramdown
 kramdown:
